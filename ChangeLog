@@ -4,6 +4,7 @@
 
 	* konames-utf.sty:
 	- no pdffakespace in dvi mode
+	- do not use \koPseudoSpaceskip command
 
 2026-11-01      Dohyun Kim <nomosnomos at gmail com>
 

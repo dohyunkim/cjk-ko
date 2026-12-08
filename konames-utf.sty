@@ -160,5 +160,7 @@
         \ifdefined\pdfoutput  \the\pdfoutput  \fi\fi > \z@
   \protected\def\koDoubleSpaceChar{\pdffakespace\pdffakespace\hskip\z@skip}
 \fi
+% we do not use this command any more
+\protected\def\koPseudoSpaceskip{\hskip\fontdimen2\font plus\fontdimen3\font minus\fontdimen4\font}
 
 \endinput

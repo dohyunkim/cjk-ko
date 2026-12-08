@@ -13,7 +13,7 @@
 % version 2006/05/20 or later.
 %
 
-\ProvidesPackage{konames-utf}[2026/??/?? v2.8 UTF-8 Hangul captions]
+\ProvidesPackage{konames-utf}[2027/01/01 v2.8 UTF-8 Hangul captions]
 
 \begingroup\expandafter\expandafter\expandafter\endgroup
 \expandafter\ifx\csname if@hanja\endcsname\relax
@@ -138,21 +138,20 @@
 }{}
 
 %%% adapt to latex-lab's section heading templates
-\protected\def\koPseudoSpaceskip{\hskip\fontdimen2\font plus\fontdimen3\font minus\fontdimen4\font}
 % part
 \IfInstanceExistsT{heading}{part}{\EditInstance{heading}{part}{
     text=\NoValue,
-    number-format=\KSTHE\nobreak\koPseudoSpaceskip#1\koPseudoSpaceskip\partname,
+    number-format=\KSTHE\nobreakspace#1\ \partname,
     punct-format=#1\koDoubleSpaceChar,
 }}
 % chapter
 \IfInstanceExistsT{heading}{chapter}{\EditInstance{heading}{chapter}{
     text=\NoValue,
-    number-format=\KSTHE\nobreak\koPseudoSpaceskip#1\koPseudoSpaceskip\chaptername,
+    number-format=\KSTHE\nobreakspace#1\ \chaptername,
     punct-format=#1\koDoubleSpaceChar,
   }\AddToHook{cmd/appendix/after}{\EditInstance{heading}{chapter}{
     text=\NoValue,
-    number-format=\appendixname\nobreak\koPseudoSpaceskip#1,
+    number-format=\appendixname\nobreakspace#1,
     punct-format=#1\koDoubleSpaceChar,
 }}}
 % no pdffakespace in dvi mode
